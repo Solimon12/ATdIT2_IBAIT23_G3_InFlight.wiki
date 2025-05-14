@@ -15,7 +15,7 @@ Dabei werden typische Nutzungsszenarien, Rollenprofile und Funktionen erklärt s
 
 | Bereich                        | Inhalt                                                                                          |
 |-------------------------------|-------------------------------------------------------------------------------------------------|
-| [Benutzerdokumentation](Benutzerdokumentation) | Beschreibung von Nutzerrollen (z. B. Crew, Passagiere, Wartungspersonal), Anwendungsbeispielen, Funktionsbeschreibungen sowie Nutzerführung. |
+| [Benutzerdokumentation](Benutzerdokumentation) | Beschreibung von Nutzerführung (Passagiere, Pilot, Photograph, Fluglotse & Flugbegleiter) |
 
 ---
 ## Benutzeroberflächen 
