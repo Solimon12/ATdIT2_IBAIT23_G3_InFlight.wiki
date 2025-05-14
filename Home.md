@@ -29,7 +29,7 @@ Hier findet man alle relevanten Inhalte strukturiert aufbereitet – von der Cod
 
 
 Die Projektgruppe ist jederzeit offen für Rückmeldungen & Fragen.  
-Kontaktinformationen sind im [README der Hauptseite](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/main/README.md) zu finden.
+Kontaktinformationen sind im [README der Hauptseite](../README.md) zu finden.
 
 ---
 
