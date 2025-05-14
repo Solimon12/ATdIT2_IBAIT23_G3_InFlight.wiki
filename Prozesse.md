@@ -1,0 +1,34 @@
+#  Signavio-Prozesse
+
+Willkommen zur Übersicht der dokumentierten Geschäftsprozesse im Rahmen des Projekts **Lumina**. Mithilfe von Signavio wurden verschiedene Prozesse modelliert, die Abläufe rund um den Weltraumtourismus visualisieren und strukturieren.
+
+---
+
+## Wie man die Prozesse liest
+
+Die Signavio-Prozessmodelle sind hierarchisch aufgebaut. Um ein besseres Verständnis für die Abläufe zu erhalten, empfiehlt es sich, in folgender Reihenfolge vorzugehen:
+
+1. **Start mit dem Überprozess „Weltraumflug“**  
+   → Dieser bietet einen Überblick über alle Hauptaktivitäten des Projekts und dient als Einstiegspunkt in die Prozesswelt von **Lumina**.
+
+2. **Folge der Kette relevanter Teilprozesse**  
+   → Vom Task *„Bord-System nutzen“* gelangt man direkt in den detaillierten Prozess *„Aktivitätsbuchung überarbeitet“*.
+
+3. **Nutze die „aufklappbaren“ Unterelemente**  
+   → In Prozessen wie *„Aktivitätsbuchung“* sind einzelne Aktivitäten (z. B. *„Live-Kamera“*) mit Unterprozessen versehen, die bei Bedarf aufgerufen bzw. aufgeklappt werden können.
+
+>  **Hinweis**: Alle Prozesse orientieren sich an BPMN-Standards und sind modular aufgebaut – ideal zur Erweiterung oder Anpassung.
+
+---
+
+## 📂 Übersicht der Signavio-Prozesse
+
+| Prozessname                     | Beschreibung                                                                 | Link / Datei |
+|----------------------------------|------------------------------------------------------------------------------|--------------|
+| **Weltraumflug (Hauptprozess)**  | Oberster Prozess zur Koordination aller Kunden- und Systeminteraktionen     | [PDF öffnen](../dokumente/signavio/Weltraumflug.pdf) |
+| **Bord-System nutzen**           | Prozess zur Verwendung der interaktiven Bordservices                        | [PDF öffnen](../dokumente/signavio/Bord-System.pdf) |
+| **Aktivitätsbuchung überarbeitet** | Ablauf der Reservierung von Aktivitäten an Bord und im All                  | [PDF öffnen](../dokumente/signavio/Aktivitätsbuchung.pdf) |
+| **Live-Kamera Prozess**          | Unterprozess zur Verwaltung und Anzeige der Außenkamera                     | [PDF öffnen](../dokumente/signavio/Live-Kamera.pdf) |
+
+
+
