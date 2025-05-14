@@ -15,7 +15,7 @@ Die Signavio-Prozessmodelle sind hierarchisch aufgebaut. Um ein besseres Verstä
    → Vom Task *„Bord-System nutzen“* gelangt man direkt in den detaillierten Prozess *„Aktivitätsbuchung überarbeitet“*.
 
 3. **Nutze die „aufklappbaren“ Unterelemente**  
-   → In Prozessen wie *„Aktivitätsbuchung“* sind einzelne Aktivitäten (z. B. *„Live-Kamera“*) mit Unterprozessen versehen, die bei Bedarf aufgerufen bzw. aufgeklappt werden können.
+   → In Prozessen wie *„Aktivitätsbuchung“* sind einzelne Aktivitäten (z. B. *„Livestream nutzen & Foto Service“*) ist mit einem Unterprozess  „Live-Kamera Buchung“ versehen, der bei Bedarf aufgerufen bzw. aufgeklappt werden kann.
 
 >  **Hinweis**: Alle Prozesse orientieren sich an BPMN-Standards und sind modular aufgebaut – ideal zur Erweiterung oder Anpassung.
 
