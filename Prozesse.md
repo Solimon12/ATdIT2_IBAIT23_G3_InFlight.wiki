@@ -1,6 +1,6 @@
 #  Signavio-Prozesse
 
-Willkommen zur Übersicht der dokumentierten Geschäftsprozesse im Rahmen des Projekts **Lumina**. Mithilfe von Signavio wurden verschiedene Prozesse modelliert, die Abläufe rund um den Weltraumtourismus visualisieren und strukturieren.
+Willkommen zur Übersicht der dokumentierten Prozess, mithilfe von Signavio wurden verschiedene Prozesse modelliert, die Abläufe rund um den Weltraumtourismus visualisieren und strukturieren.
 
 ---
 
