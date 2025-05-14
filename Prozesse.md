@@ -32,8 +32,7 @@ Die Signavio-Prozessmodelle sind hierarchisch aufgebaut. Um ein besseres Verstä
 
 Eine vollständige Übersicht aller modellierten Prozess von **LUMINA** ist im folgenden Signavio Verzeichnis zu finden. Es dient als zentrale Referenz zur Prozessdokumentation und bildet alle zusammenhängenden Abläufe strukturiert ab.
 
-[Zum Signavio-Prozessmodell](Ist jetzt drinnen, am besten machen wir das doppelt einmal die Dateien als pdf und dann noch ein link zu signavio habe jetzt einen Ordner erstellt wo die finalen Prozesse drinnen sind:
-https://academic.signavio.com/p/explorer#/directory/b79a3971a03c4d4d973cd435cb574aaa)
+[Zum Signavio-Prozessmodell](https://academic.signavio.com/p/explorer#/directory/b79a3971a03c4d4d973cd435cb574aaa)
 
 
 
