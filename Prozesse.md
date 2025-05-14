@@ -25,7 +25,7 @@ Die Signavio-Prozessmodelle sind hierarchisch aufgebaut. Um ein besseres Verstä
 
 | Prozessname                     | Beschreibung                                                                 | Link / Datei |
 |----------------------------------|------------------------------------------------------------------------------|--------------|
-| **Weltraumflug (Hauptprozess)**  | Oberster Prozess zur Koordination aller Kunden- und Systeminteraktionen     | [PDF öffnen](../dokumente/signavio/Weltraumflug.pdf) |
+| **Weltraumflug (Hauptprozess)**  | Oberster Prozess zur Koordination aller Kunden- und Systeminteraktionen     | [PDF öffnen](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/d2efdac99c0c9de315398da35ea2160040a23910/documents/Weltraumflug%20-%20%C3%9Cberprozess%20final%20(1).pdf) |
 | **Bord-System nutzen**           | Prozess zur Verwendung der interaktiven Bordservices                        | [PDF öffnen](../dokumente/signavio/Bord-System.pdf) |
 | **Aktivitätsbuchung überarbeitet** | Ablauf der Reservierung von Aktivitäten an Bord und im All                  | [PDF öffnen](../dokumente/signavio/Aktivitätsbuchung.pdf) |
 | **Live-Kamera Prozess**          | Unterprozess zur Verwaltung und Anzeige der Außenkamera                     | [PDF öffnen](../dokumente/signavio/Live-Kamera.pdf) |
