@@ -13,7 +13,7 @@ Dieses Wiki dient als zentrale Plattform für alle technischen, gestalterischen 
 | [👨‍💻 Code-Dokumentation](Code-Dokumentation) | Struktur und technische Details des LUMINA-Systems |
 | [🧭 Prozesse (BPMN/Signavio)](Prozesse) | Modellierte Abläufe mithilfe von Signavio |
 | [🖼️ UI & Dokumentation](UI-Benutzerdokumentation) | Entwürfe der Benutzeroberfläche, sowie die Benutzerdokumentation|
-| [📊 Präsentationen & Projektunterlagen](Praesentationen) | Abschlusspräsentation & Personas |
+| [📊 Präsentationen & Projektunterlagen](Praesentation) | Abschlusspräsentation & Personas |
 ---
 
 
