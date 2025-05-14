@@ -3,7 +3,6 @@
 **LUMINA** ist mehr als nur Software – es ist ein Gesamtsystem für personalisierten Service, maximale Sicherheit und exklusive Erlebnisse an Bord kommerzieller Raumflüge.  
 Dieses Wiki dient als zentrale Plattform für alle technischen, gestalterischen und prozessbezogenen Dokumente des Projekts.  
 
-Hier findet man alle relevanten Inhalte strukturiert aufbereitet – von der Code-Dokumentation über die UI-Gestaltung bis hin zu Prozessmodellen und Präsentationen.
 
 ---
 
