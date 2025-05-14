@@ -1,4 +1,4 @@
-# 🛰️ Willkommen im LUMINA-Wiki
+# Willkommen im LUMINA-Wiki
 
 **LUMINA** ist mehr als nur Software – es ist ein Gesamtsystem für personalisierten Service, maximale Sicherheit und exklusive Erlebnisse an Bord kommerzieller Raumflüge.  
 Dieses Wiki dient als zentrale Plattform für alle technischen, gestalterischen und prozessbezogenen Dokumente des Projekts.  
@@ -7,7 +7,7 @@ Hier findet man alle relevanten Inhalte strukturiert aufbereitet – von der Cod
 
 ---
 
-## 📂 Inhaltsverzeichnis
+## Inhaltsverzeichnis
 
 | Thema | Beschreibung |
 |-------|--------------|
@@ -20,7 +20,7 @@ Hier findet man alle relevanten Inhalte strukturiert aufbereitet – von der Cod
 ---
 
 
-## 📌 Hinweise zur Nutzung des Wikis
+## Hinweise zur Nutzung des Wikis
 
 - Die Inhalte sind thematisch geordnet – jedes Thema hat eine eigene Seite.
 - Technische Dateien (z. B. .svg, .png, .excalidraw, .pdf) befinden sich im Repository-Ordner [`/documents`](../tree/main/documents).
@@ -29,7 +29,7 @@ Hier findet man alle relevanten Inhalte strukturiert aufbereitet – von der Cod
 
 
 Die Projektgruppe ist jederzeit offen für Rückmeldungen & Fragen.  
-Kontaktinformationen sind im [README der Hauptseite](../README.md) zu finden.
+Kontaktinformationen sind im [README der Hauptseite](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/wiki) zu finden.
 
 ---
 
