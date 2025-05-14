@@ -15,8 +15,6 @@ Hier findet man alle relevanten Inhalte strukturiert aufbereitet – von der Cod
 | [🧭 Prozesse (BPMN/Signavio)](Prozesse) | Modellierte Abläufe mithilfe von Signavio |
 | [🖼️ UI & Design](UI-und-Design) | Entwürfe der Benutzeroberfläche|
 | [📊 Präsentationen & Projektunterlagen](Praesentationen) | Abschlusspräsentation & Personas |
-| [📎 Dokumentenübersicht](Dokumentenstruktur) | Verzeichnis aller eingebundenen Dateien im Repository |
-
 ---
 
 
