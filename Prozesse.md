@@ -21,7 +21,7 @@ Die Signavio-Prozessmodelle sind hierarchisch aufgebaut. Um ein besseres Verstä
 
 ---
 
-## 📂 Übersicht der Signavio-Prozesse
+##  Übersicht der Signavio-Prozesse
 
 | Prozessname                     | Beschreibung                                                                 | Link / Datei |
 |----------------------------------|------------------------------------------------------------------------------|--------------|
