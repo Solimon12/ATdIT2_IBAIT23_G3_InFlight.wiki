@@ -1,0 +1,32 @@
+# UI & Benutzeroberflächen-Dokumentation
+
+Diese Seite bietet eine zentrale Übersicht über die Nutzung und Gestaltung der Software **LUMINA** aus Sicht der Endnutzenden. Sie beschreibt die Interaktionen mit dem System und die Umsetzung der Benutzeroberfläche entlang zentraler Nutzungsszenarien. 
+
+---
+
+## Ziel der Dokumentation
+
+Ziel ist es, transparent darzustellen, wie Nutzerinnen und Nutzer mit dem System interagieren, welche Anforderungen und Rollen berücksichtigt wurden und wie sich die Bedienung der Oberfläche gestaltet.  
+Dabei werden typische Nutzungsszenarien, Rollenprofile und Funktionen erklärt sowie die logische Struktur und visuelle Umsetzung der Oberfläche dargestellt.
+
+---
+
+## Dokumentation
+
+| Bereich                        | Inhalt                                                                                          |
+|-------------------------------|-------------------------------------------------------------------------------------------------|
+| [Benutzerdokumentation](Benutzerdokumentation) | Beschreibung von Nutzerrollen (z. B. Crew, Passagiere, Wartungspersonal), Anwendungsbeispielen, Funktionsbeschreibungen sowie Nutzerführung. |
+
+---
+## Benutzeroberflächen 
+Die Benutzeroberfläche von **LUMINA** existiert in fünf Varianten, die jeweils auf eine spezifische Nutzerrolle zugeschnitten sind.
+
+| **Perspektive**   | **Beschreibung** |
+|-------------------|------------------|
+| **Passagier**     | Fokus auf personalisierte Services, Buchung von Aktivitäten, Unterhaltungsangebote und Reiseinformationen. |
+| **Pilot**         | Zugriff auf sicherheitsrelevante Daten, Flugstatus, Kommunikationssysteme und technische Steuerung. |
+| **Flugbegleiter** | Verwaltung der Passagiere und Bearbeitung von Sonderanfragen. |
+| **Fluglotse**     | Koordination des Luftraums, Flugüberwachung sowie Kommunikation mit Cockpit. |
+| **Fotograf**      | Fokus auf Betreuung der gebuchten Weltraumfotos |
+
+
