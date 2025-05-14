@@ -30,4 +30,4 @@ Kontaktinformationen sind im [README der Hauptseite](https://github.com/Solimon1
 
 ---
 
-Viel Spaß beim Erkunden von **LUMINA – der In-Flight Experience von morgen** 🚀
+Viel Spaß beim Erkunden von **LUMINA**
