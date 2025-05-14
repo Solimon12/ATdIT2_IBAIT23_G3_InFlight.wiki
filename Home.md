@@ -13,7 +13,7 @@ Hier findet man alle relevanten Inhalte strukturiert aufbereitet – von der Cod
 |-------|--------------|
 | [👨‍💻 Code-Dokumentation](Code-Dokumentation) | Struktur und technische Details des LUMINA-Systems |
 | [🧭 Prozesse (BPMN/Signavio)](Prozesse) | Modellierte Abläufe mithilfe von Signavio |
-| [🖼️ UI & Design](UI-und-Design) | Entwürfe der Benutzeroberfläche|
+| [🖼️ UI & Dokumentation](UI-Benutzerdokumentation) | Entwürfe der Benutzeroberfläche, sowie die Benutzerdokumentation|
 | [📊 Präsentationen & Projektunterlagen](Praesentationen) | Abschlusspräsentation & Personas |
 ---
 
