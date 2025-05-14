@@ -23,7 +23,7 @@ Hier findet man alle relevanten Inhalte strukturiert aufbereitet – von der Cod
 ## Hinweise zur Nutzung des Wikis
 
 - Die Inhalte sind thematisch geordnet – jedes Thema hat eine eigene Seite.
-- Technische Dateien (z. B. .svg, .png, .excalidraw, .pdf) befinden sich im Repository-Ordner [`/documents`](../tree/main/documents).
+- Technische Dateien (z. B. .svg, .png, .excalidraw, .pdf) befinden sich im Repository-Ordner [`/documents`](documents).
 
 ---
 
