@@ -1,0 +1,30 @@
+# Lumina - Code-Dokumentation
+
+Willkommen zur **Lumina** Code-Dokumentation! Hier finden Sie alle wichtigen Informationen, um mit der Implementierung und Nutzung des Codes zu beginnen.
+
+---
+
+## Einführung
+
+Die **Lumina**-Softwarelösung bietet eine effiziente und benutzerfreundliche Plattform für das Management von Weltraumtourismus-Flügen. Diese Dokumentation hilft Entwicklern dabei, sich mit dem Code vertraut zu machen und zu verstehen, wie sie die Anwendung installieren, ausführen und anpassen können.
+
+---
+
+##  Voraussetzungen
+
+Bevor mit der Implementierung des Codes begonnen wird, stellen Sie sicher, dass die folgenden Voraussetzungen erfüllt sind:
+
+- **Node.js** (für das Frontend)
+- **Java JDK** (für das Backend)
+- **MySQL** oder **PostgreSQL** (Datenbank)
+
+---
+
+## Installation und Setup
+
+1. **Repository klonen:**
+
+   Klonen Sie das Repository auf Ihre lokale Maschine:
+
+   ```bash
+   git clone https://github.com/DeinBenutzername/Lumina.git
