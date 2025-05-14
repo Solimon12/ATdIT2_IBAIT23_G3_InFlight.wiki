@@ -23,7 +23,7 @@ Hier findet man alle relevanten Inhalte strukturiert aufbereitet – von der Cod
 ## Hinweise zur Nutzung des Wikis
 
 - Die Inhalte sind thematisch geordnet – jedes Thema hat eine eigene Seite.
-- Technische Dateien (z. B. .svg, .png, .excalidraw, .pdf) befinden sich im Repository-Ordner [`/documents`](documents).
+- Technische Dateien (z. B. .svg, .png, .excalidraw, .pdf) befinden sich im Repository-Ordner [`/documents`](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/tree/master/documents).
 
 ---
 
