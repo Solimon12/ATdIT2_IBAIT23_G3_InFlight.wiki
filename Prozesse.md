@@ -1,4 +1,4 @@
-#  Signavio-Prozesse
+#  Prozessmodellierung
 
 Willkommen zur Übersicht der dokumentierten Prozess, mithilfe von Signavio wurden verschiedene Prozesse modelliert, die Abläufe rund um den Weltraumtourismus visualisieren und strukturieren.
 
