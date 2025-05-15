@@ -50,11 +50,11 @@ cd idea-IC-*/bin
 3. Erste Einrichtung
 - Einstellungen importieren (optional)
 - UI & Plugins auswählen
-- IntelliJ ist bereit 🎉
+- IntelliJ ist bereit 
 
 ---
 
-## Installation und Setup
+## Installation und Setup des Codes
 
 1. **Repository klonen:**
 
