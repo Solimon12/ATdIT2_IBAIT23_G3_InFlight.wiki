@@ -75,9 +75,9 @@ cd idea-IC-*/bin
 
 ___
 
-##  Explore Our InFlight Java Documentation
+## Unsere InFlight Java-Dokumentation entdecken
 
-Click the button below to inspect the **ATdIT2 InFlight Java** Documentation:
+Klicke auf den folgenden Button, um die **ATdIT2 InFlight Java**-Dokumentation einzusehen:
 
 <a href="https://solimon12.github.io/ATdIT2_IBAIT23_G3_InFlight/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/☁️-Launch%20JavaDoc-brightgreen?style=for-the-badge" alt="Open InFlight"/>
