@@ -8,7 +8,7 @@ Auf dieser Seite befinden sich die Abschlusspräsentationen, die im Rahmen des P
 
 Die Präsentationen bieten einen Überblick über Konzept, Architektur, Business-Modelle und Projektergebnisse. Sie eignen sich insbesondere für Stakeholder, Partner und die interne Dokumentation.
 
-- [Abschlusspräsentation (PDF)](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/d2efdac99c0c9de315398da35ea2160040a23910/documents/UrlaubImAll.pdf)
+- [Abschlusspräsentation (PDF)](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/70a6b08b0cdb8d1ebd0bf74085e75e9a91f4dada/docs/documents/UrlaubImAll.pdf)
 
 ---
 
