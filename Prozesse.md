@@ -30,7 +30,7 @@ Die Signavio-Prozessmodelle sind hierarchisch aufgebaut. Um ein besseres Verstä
 | **Live-Kamera Buchung**          | Unterprozess zum Anzeigen der Außenkamera                     | [PDF öffnen](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/master/docs/documents/Live-Kamera%20Buchung%20final.pdf) |
 
 
-Eine vollständige Übersicht aller modellierten Prozess von **LUMINA** ist im folgenden Signavio Verzeichnis zu finden unter `Gemeinsame Dokumente > IBAIT23_G3 > Final Process`. Es dient als zentrale Referenz zur Prozessdokumentation und bildet alle zusammenhängenden Abläufe strukturiert ab.
+Eine vollständige Übersicht aller modellierten Prozess von **LUMINA** ist im folgenden Signavio Verzeichnis zu finden unter `Gemeinsame Dokumente > IBAIT23_G3 > Final Process`. 
 
 [Zum Signavio-Prozessmodell](https://academic.signavio.com/p/explorer#/directory/b79a3971a03c4d4d973cd435cb574aaa)
 
