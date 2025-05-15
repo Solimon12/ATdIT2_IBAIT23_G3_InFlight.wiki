@@ -27,7 +27,7 @@ Bevor mit der Implementierung des Codes begonnen wird, stellen Sie sicher, dass 
    Klonen Sie das Repository auf Ihre lokale Maschine:
 
    ```bash
-   git clone https://github.com/DeinBenutzername/Lumina.git
+   git clone https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight
 
 ___
 
