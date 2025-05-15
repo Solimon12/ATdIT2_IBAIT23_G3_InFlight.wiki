@@ -35,6 +35,8 @@ ___
 
 Click the button below to inspect the **ATdIT2 InFlight Java Documentation** showcase:
 
-[![Open InFlight](https://img.shields.io/badge/☁️-Launch%20InFlight-brightgreen?style=for-the-badge)](https://solimon12.github.io/ATdIT2_IBAIT23_G3_InFlight/)
+<a href="https://solimon12.github.io/ATdIT2_IBAIT23_G3_InFlight/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/☁️-Launch%20InFlight-brightgreen?style=for-the-badge" alt="Open InFlight"/>
+</a>
 
 
