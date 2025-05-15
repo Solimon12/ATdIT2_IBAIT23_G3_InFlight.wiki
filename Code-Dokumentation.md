@@ -28,3 +28,13 @@ Bevor mit der Implementierung des Codes begonnen wird, stellen Sie sicher, dass 
 
    ```bash
    git clone https://github.com/DeinBenutzername/Lumina.git
+
+___
+
+## 🚀 Explore Our InFlight Demo
+
+Click the button below to inspect the **ATdIT2 InFlight Java Documentation** showcase:
+
+[![Open InFlight](https://img.shields.io/badge/☁️-Launch%20InFlight-brightgreen?style=for-the-badge)](https://solimon12.github.io/ATdIT2_IBAIT23_G3_InFlight/)
+
+
