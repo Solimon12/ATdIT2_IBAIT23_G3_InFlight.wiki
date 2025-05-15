@@ -31,7 +31,7 @@ Bevor mit der Implementierung des Codes begonnen wird, stellen Sie sicher, dass 
 
 ___
 
-## 🚀 Explore Our InFlight Java Documentation
+##  Explore Our InFlight Java Documentation
 
 Click the button below to inspect the **ATdIT2 InFlight Java** Documentation:
 
