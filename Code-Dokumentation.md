@@ -15,6 +15,42 @@ Die **Lumina**-Softwarelösung bietet eine effiziente und benutzerfreundliche Pl
 Bevor mit der Implementierung des Codes begonnen wird, stellen Sie sicher, dass die folgenden Voraussetzungen erfüllt sind:
 
 - IntelliJ IDEA ist installiert (Community oder Ultimate Edition)
+#### falls nicht vorhanden so IntelliJ IDEA installieren:
+
+
+ 1. Download
+
+- Offizielle Website: [https://www.jetbrains.com/idea/download](https://www.jetbrains.com/idea/download)
+- Wähle **Community Edition**
+- Lade die passende Version für dein Betriebssystem herunter (Windows, macOS, Linux)
+
+
+2. Installation
+
+ **Windows**
+- `.exe`-Datei ausführen
+- Installationspfad wählen
+- Optional: „Add to PATH“ aktivieren
+- IntelliJ starten
+
+**macOS**
+- `.dmg` öffnen
+- IntelliJ in den **Applications**-Ordner ziehen
+- Aus Programme starten (ggf. mit Rechtsklick → Öffnen)
+
+**Linux**
+```bash
+tar -xzf ideaIC-*.tar.gz
+cd idea-IC-*/bin
+./idea.sh
+```
+
+
+
+3. Erste Einrichtung
+- Einstellungen importieren (optional)
+- UI & Plugins auswählen
+- IntelliJ ist bereit 🎉
 
 ---
 
