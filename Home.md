@@ -20,7 +20,7 @@ Dieses Wiki dient als zentrale Plattform für alle technischen, gestalterischen 
 ## Hinweise zur Nutzung des Wikis
 
 - Die Inhalte sind thematisch geordnet – jedes Thema hat eine eigene Seite.
-- Technische Dateien (z. B. .svg, .png, .excalidraw, .pdf) befinden sich im Repository-Ordner [`/docs`](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/tree/70a6b08b0cdb8d1ebd0bf74085e75e9a91f4dada/docs).
+- Technische Dateien befinden sich im Repository-Ordner [`/docs`](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/tree/70a6b08b0cdb8d1ebd0bf74085e75e9a91f4dada/docs).
 
 ---
 
