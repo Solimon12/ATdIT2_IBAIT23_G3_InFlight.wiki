@@ -14,9 +14,7 @@ Die **Lumina**-Softwarelösung bietet eine effiziente und benutzerfreundliche Pl
 
 Bevor mit der Implementierung des Codes begonnen wird, stellen Sie sicher, dass die folgenden Voraussetzungen erfüllt sind:
 
-- **Node.js** (für das Frontend)
-- **Java JDK** (für das Backend)
-- **MySQL** oder **PostgreSQL** (Datenbank)
+- IntelliJ IDEA ist installiert (Community oder Ultimate Edition)
 
 ---
 
