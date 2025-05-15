@@ -16,5 +16,5 @@ Die Präsentationen bieten einen Überblick über Konzept, Architektur, Business
 
 Die folgenden Personas beschreiben fiktive Vertreter unserer Zielgruppen und helfen dabei, Entscheidungen aus Sicht der Nutzer zu treffen.
 
-- [Personas-Dokumentation (PDF)](../path/zu/Personas.pdf)
+- [Personas-Dokumentation (PDF)](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/aca747abf64c835b02101ac2e45138772fc5b57b/docs/documents/InFlight_Group3_Personas.pdf)
 
