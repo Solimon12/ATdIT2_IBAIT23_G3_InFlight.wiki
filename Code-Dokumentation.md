@@ -29,6 +29,16 @@ Bevor mit der Implementierung des Codes begonnen wird, stellen Sie sicher, dass 
    ```bash
    https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight
 
+2. **Dann IntelliJ IDE starten**
+
+
+   über Terminal: 
+
+
+
+> `File > Open` → den gerade geklonten Ordner auswählen
+
+
 ___
 
 ##  Explore Our InFlight Java Documentation
