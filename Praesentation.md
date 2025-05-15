@@ -8,8 +8,7 @@ Auf dieser Seite befinden sich die Abschlusspräsentationen, die im Rahmen des P
 
 Die Präsentationen bieten einen Überblick über Konzept, Architektur, Business-Modelle und Projektergebnisse. Sie eignen sich insbesondere für Stakeholder, Partner und die interne Dokumentation.
 
-- [Projektvorstellung (PDF)](../path/zur/Projektvorstellung.pdf)
-- [Abschlusspräsentation (PDF)](../path/zur/Abschlusspraesentation.pdf)
+- [Abschlusspräsentation (PDF)](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/d2efdac99c0c9de315398da35ea2160040a23910/documents/UrlaubImAll.pdf)
 
 ---
 
@@ -18,4 +17,4 @@ Die Präsentationen bieten einen Überblick über Konzept, Architektur, Business
 Die folgenden Personas beschreiben fiktive Vertreter unserer Zielgruppen und helfen dabei, Entscheidungen aus Sicht der Nutzer zu treffen.
 
 - [Personas-Dokumentation (PDF)](../path/zu/Personas.pdf)
-- [Zusammenfassung der Personas (Markdown)](../path/zu/personas.md)
+
