@@ -12,7 +12,7 @@ Dieses Wiki dient als zentrale Plattform für alle technischen, gestalterischen 
 |-------|--------------|
 | [👨‍💻 Code-Dokumentation](Code-Dokumentation) | Struktur und technische Details des LUMINA-Systems |
 | [🧭 Prozesse (BPMN/Signavio)](Prozesse) | Modellierte Abläufe mithilfe von Signavio |
-| [🖼️ UI & Dokumentation](UI-Benutzerdokumentation) | Entwürfe der Benutzeroberfläche, sowie die Benutzerdokumentation|
+| [🖼️ UI & Dokumentation](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/wiki/UI%E2%80%90Benutzerdokumentation) | Entwürfe der Benutzeroberfläche, sowie die Benutzerdokumentation|
 | [📊 Präsentation](Praesentation) | Abschlusspräsentation & Personas |
 ---
 
