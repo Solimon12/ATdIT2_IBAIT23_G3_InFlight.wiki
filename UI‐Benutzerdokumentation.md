@@ -15,7 +15,7 @@ Dabei werden typische Nutzungsszenarien, Rollenprofile und Funktionen erklärt s
 
 | Bereich                        | Inhalt                                                                                          |
 |-------------------------------|-------------------------------------------------------------------------------------------------|
-| [Benutzerdokumentation](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/d8cc96ccf079d0a934439f2d5892aad77797abb2/docs/documents/Enduser-Doku.pdf) | Beschreibung von der Nutzerführung für den Passagier |
+| [Benutzerdokumentation](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/7cc6b900db1dc673c658b5e74b295087abc317d5/docs/documents/Enduser-Doku%20(1).pdf) | Beschreibung von der Nutzerführung für den Passagier |
 
 ---
 ## Benutzeroberflächen 
