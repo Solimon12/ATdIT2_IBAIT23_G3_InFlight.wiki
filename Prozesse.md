@@ -25,9 +25,9 @@ Die Signavio-Prozessmodelle sind hierarchisch aufgebaut. Um ein besseres Verstä
 
 | Prozessname                     | Beschreibung                                                                 | Link / Datei |
 |----------------------------------|------------------------------------------------------------------------------|--------------|
-| **Weltraumflug (Hauptprozess)**  | Oberster Prozess zur Koordination aller Kunden- und Systeminteraktionen     | [PDF öffnen](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/master/docs/documents/Weltraumflug%20-%20%C3%9Cberprozess%20final%20(1).pdf) |
-| **Aktivitätsbuchung** | Ablauf der Reservierung von Aktivitäten an Bord und im All                  | [PDF öffnen](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/master/docs/documents/Aktivit%C3%A4tsprozess%20final.pdf) |
-| **Live-Kamera Buchung**          | Unterprozess zum Anzeigen der Außenkamera                     | [PDF öffnen](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/master/docs/documents/Live-Kamera%20Buchung%20final.pdf) |
+| **Weltraumflug (Hauptprozess)**  | Oberster Prozess zur Koordination aller Kunden- und Systeminteraktionen     | [PDF öffnen](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/78e76d73bb3a68b1bfc7ef2cc626fd881de9b05c/docs/documents/Weltraumflug%20-%20%C3%9Cberprozess%20-%20Gruppe%203.pdf) |
+| **Aktivitätsbuchung** | Ablauf der Reservierung von Aktivitäten an Bord und im All                  | [PDF öffnen](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/78e76d73bb3a68b1bfc7ef2cc626fd881de9b05c/docs/documents/Aktivit%C3%A4tsprozess%20-%20Gruppe%203.pdf) |
+| **Live-Kamera Buchung**          | Unterprozess zum Anzeigen der Außenkamera                     | [PDF öffnen](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/78e76d73bb3a68b1bfc7ef2cc626fd881de9b05c/docs/documents/Live-Kamera%20Buchung%20-%20Gruppe%203.pdf) |
 
 
 Eine vollständige Übersicht aller modellierten Prozess von **LUMINA** ist im folgenden Signavio Verzeichnis zu finden unter `Gemeinsame Dokumente > IBAIT23_G3 > Final Process`. 
