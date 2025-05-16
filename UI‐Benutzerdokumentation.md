@@ -28,5 +28,7 @@ Die Benutzeroberfläche von **LUMINA** existiert in fünf Varianten, die jeweils
 | **Flugbegleiter** | Verwaltung der Passagiere und Bearbeitung von Sonderanfragen. |
 | **Fluglotse**     | Koordination des Luftraums, Flugüberwachung sowie Kommunikation mit Cockpit. |
 | **Fotograf**      | Fokus auf Betreuung der gebuchten Weltraumfotos |
+> **Hinweis:** Falls bereits ein Figma-Account vorhanden ist, können die UI-Mockups unter folgendem Link eingesehen werden: [Figma UI Mockups ansehen](https://www.figma.com/design/KEjjD8iQLSbelANH8XLHah/Starting-page?node-id=21-3&p=f&t=JlWNSSe5e1pioiix-0)
+
 
 
