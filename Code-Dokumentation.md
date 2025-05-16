@@ -73,7 +73,7 @@ cd idea-IC-*/bin
 > `File > Open` → den gerade geklonten Ordner auswählen
 
 
-Einen umfassenden Einblick in die technische Umsetzung bietet unsere [Code-Dokumentationsübersicht](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/cae011ceef8513d3411cbb5173e4939d6c1ef121/docs/documents/TechnischeDokumentation_Gruppe3.pdf), inklusive Implementierungsdetails und Struktur des Projekts.
+Einen umfassenden Einblick in die technische Umsetzung bietet unsere [Code-Dokumentationsübersicht](https://github.com/Solimon12/ATdIT2_IBAIT23_G3_InFlight/blob/c81d65912f5401bb3f45ba9d35254ab87080b32e/docs/documents/TechnischeDokumentation_Gruppe3%20.pdf), inklusive Implementierungsdetails und Struktur des Projekts.
 
 ---
 
