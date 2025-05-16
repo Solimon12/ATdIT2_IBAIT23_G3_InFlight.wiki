@@ -73,7 +73,9 @@ cd idea-IC-*/bin
 > `File > Open` → den gerade geklonten Ordner auswählen
 
 
-___
+Einen umfassenden Einblick in die technische Umsetzung bietet unsere [Code-Dokumentationsübersicht](Link-zur-Seite), inklusive Implementierungsdetails und Struktur des Projekts.
+
+---
 
 ## Unsere InFlight Java-Dokumentation entdecken
 
